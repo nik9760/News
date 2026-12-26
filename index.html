@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Masai Mara Times</title>
+<meta name="claude:search" content="A love story designed as a vintage morning newspaper, with a front-page headline, a story for each memory, a forecast, small notices and a letter from the editor.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,900;1,400&family=Old+Standard+TT&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light}
+body{margin:0;background:#f3ead8;color:#241c15;font:1.05rem/1.65 'Old Standard TT',Georgia,serif}
+main{max-width:36rem;margin:auto;padding:1.25rem}
+header,article,.box{text-align:center}
+.name{font:2.8rem/1.1 UnifrakturMaguntia,serif;margin:0}
+.rule{border-block:3px double;padding:.3rem;margin:.6rem 0;font-style:italic}
+h1{font:900 3.2rem/1.02 'Playfair Display',serif;margin:1rem 0 .5rem}
+h2{font:900 1.8rem/1.15 'Playfair Display',serif;margin:0}
+article{border-top:1px solid;padding:1.5rem 0}.d{font-style:italic;color:#8d2439;margin:.3rem 0}
+.box{border:2px solid;outline:1px solid;outline-offset:4px;padding:1rem;margin:2rem 4px}
+#letter{border-top:3px double;padding-top:1rem}#letter .end{font:italic 1.5rem/1.5 'Playfair Display',serif;color:#8d2439;text-align:center}
+html{background:#f3ead8}body{background:radial-gradient(circle at 50% 0,#fffaf0,#f3ead8 45%,#e6d5b4)}
+main{animation:unfold 1.4s ease both;transform-origin:top}@keyframes unfold{from{opacity:0;transform:perspective(900px) rotateX(-35deg)}}
+.name{color:#3a1c14}h1{text-wrap:balance}
+article{position:relative}article::before{content:"❦";position:absolute;top:-.85em;left:50%;transform:translateX(-50%);background:#f0e4cb;color:#8d2439;padding:0 .7rem;font-size:1.3rem}
+article h2+.d+p::first-letter{font:900 2.9rem/.85 'Playfair Display',serif;float:left;padding:.15rem .4rem 0 0;color:#8d2439}article p{text-align:left}article .d{text-align:center}
+.box{background:#fff8e8;box-shadow:0 10px 24px #5a3a1a22}
+@media(prefers-reduced-motion:reduce){main{animation:none}}
+#o{position:fixed;inset:0;z-index:2;overflow:hidden;background:radial-gradient(circle,#5a2b25,#1c0b09 80%);display:grid;place-items:center;transition:opacity 1s;cursor:pointer;--w:min(88vw,370px)}
+#env{position:relative;width:var(--w);height:calc(var(--w)*.66);perspective:1000px}
+#env>*{position:absolute}.back{inset:0;background:#b9925f;box-shadow:0 25px 50px #0009;transition:1s}
+.front{inset:0;z-index:3;background:linear-gradient(35deg,#d9b985 49.6%,transparent 50%) left/50% 100% no-repeat,linear-gradient(-35deg,#d2b07b 49.6%,transparent 50%) right/50% 100% no-repeat,linear-gradient(#e3c795,#cfab74);clip-path:polygon(0 0,50% 52%,100% 0,100% 100%,0 100%);transition:1s}
+.flap{left:0;top:0;width:100%;height:60%;z-index:4;background:linear-gradient(#c9a46d,#e6cc9c);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s,z-index 0s .4s,opacity 1s}
+#wax{z-index:5;left:50%;top:58%;width:34%;aspect-ratio:1;translate:-50% -50%;border:0;background:none;padding:0;cursor:pointer;filter:drop-shadow(0 5px 4px #0008)}
+#wax svg{position:absolute;inset:0;width:100%;transition:.7s ease-in,opacity .5s .4s}#wax svg:first-child{clip-path:polygon(0 0,56% 0,45% 35%,57% 62%,47% 100%,0 100%)}#wax svg+svg{clip-path:polygon(56% 0,100% 0,100% 100%,47% 100%,57% 62%,45% 35%)}
+#pap{left:7%;top:6%;width:86%;height:42%;z-index:2;transition:transform 1.2s ease,z-index 0s;transform-style:preserve-3d}
+.half{position:absolute;left:0;width:100%;height:100%;background:#f6eedb;text-align:center;box-sizing:border-box;padding:.6rem;overflow:hidden}
+.half b{display:block;font:400 calc(var(--w)*.075) UnifrakturMaguntia,serif}.half strong{font:900 calc(var(--w)*.062)/1.1 'Playfair Display',serif}
+#bot{top:100%;transform-origin:top;transform:rotateX(180deg);border-top:1px solid #0003;transition:transform 1.3s ease}
+#bot::after{content:"The Masai Mara Times";position:absolute;inset:0;background:#efe4ca;display:grid;place-items:center;font:calc(var(--w)*.075) UnifrakturMaguntia,serif;transform:scaleY(-1);transition:opacity 0s .65s}
+#hint{position:fixed;bottom:calc(8vh + env(safe-area-inset-bottom,0px));color:#f3ead8;font-style:italic}
+.a #wax svg:first-child{transform:translate(-35%,25%) rotate(-25deg);opacity:0}.a #wax svg+svg{transform:translate(35%,25%) rotate(25deg);opacity:0}.a #wax{pointer-events:none}.a #hint{opacity:0}
+.b .flap{transform:rotateX(180deg);z-index:1}
+.c #pap{transform:translateY(-125%)}
+.d .back,.d .front,.d .flap{opacity:0;translate:0 40vh}.d #pap{z-index:6;transform:translateY(-10%) scale(1.08)}.d #bot{transform:rotateX(0)}.d #bot::after{opacity:0}
+</style></head><body><div id="o"><div id="env"><div class="back"></div><div id="pap"><div class="half"><b>The Masai Mara Times</b><strong>Boy still can’t believe he found her</strong></div><div class="half" id="bot"><p>Good morning. Today’s news is entirely about you. ❤️</p></div></div><div class="front"></div><div class="flap"></div><button id="wax" aria-label="Break the seal"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="r1" cx=".35" cy=".3" r=".8"><stop stop-color="#d9475b"/><stop offset=".55" stop-color="#9b1b2e"/><stop offset="1" stop-color="#55071a"/></radialGradient></defs><path fill="url(#r1)" d="M50 3C62 2 66 10 76 12S93 24 91 35s9 17 5 28-13 10-18 20-17 15-28 12-20 3-29-6-5-16-12-24S1 47 8 37s3-20 14-25S39 4 50 3Z"/><circle cx="50" cy="50" r="31" fill="none" stroke="#5e0a1c" stroke-width="4"/><circle cx="50" cy="51.5" r="31" fill="none" stroke="#e8687a" stroke-width="1" opacity=".6"/><text x="50" y="65" text-anchor="middle" font-family="UnifrakturMaguntia,serif" font-size="44" fill="#5e0a1c" stroke="#e8687a" stroke-width=".7">M</text><ellipse cx="32" cy="22" rx="14" ry="6" transform="rotate(-30 32 22)" fill="#fff" opacity=".22"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="r2" cx=".35" cy=".3" r=".8"><stop stop-color="#d9475b"/><stop offset=".55" stop-color="#9b1b2e"/><stop offset="1" stop-color="#55071a"/></radialGradient></defs><path fill="url(#r2)" d="M50 3C62 2 66 10 76 12S93 24 91 35s9 17 5 28-13 10-18 20-17 15-28 12-20 3-29-6-5-16-12-24S1 47 8 37s3-20 14-25S39 4 50 3Z"/><circle cx="50" cy="50" r="31" fill="none" stroke="#5e0a1c" stroke-width="4"/><circle cx="50" cy="51.5" r="31" fill="none" stroke="#e8687a" stroke-width="1" opacity=".6"/><text x="50" y="65" text-anchor="middle" font-family="UnifrakturMaguntia,serif" font-size="44" fill="#5e0a1c" stroke="#e8687a" stroke-width=".7">M</text><ellipse cx="32" cy="22" rx="14" ry="6" transform="rotate(-30 32 22)" fill="#fff" opacity=".22"/></svg></button></div><p id="hint">A letter for you. Tap to break the seal.</p></div><main>
+<header><p class="name">The Masai Mara Times</p><div class="rule">Special morning edition, printed for one reader only</div>
+<h1>Boy still can’t believe he found her</h1><p>Good morning. Today’s news is entirely about you.</p></header>
+<div class="box"><h2>Today’s forecast</h2><p>Bright, with a 100% chance of someone missing you. Smiles expected by the end of this page.</p></div>
+<article><h2>Two strangers say hello</h2><p class="d">16 January, Instagram</p><p>Nobody reported it at the time. One conversation began, and a certain young man’s days were never ordinary again.</p></article><article><h2>First sighting confirmed</h2><p class="d">5 June, Meerut</p><p>The voice and the messages turned out to belong to someone real. Witness says he is still not over it.</p></article><article><h2>They finally meet</h2><p class="d">6 June, Chandigarh</p><p>No screens. No distance. Just the two of them, at last.</p></article><article><h2>Lucknow gets lucky</h2><p class="d">14 June, Lucknow</p><p>A second meeting in eight days. Experts say this was no coincidence.</p></article><article><h2>The most important birthday of the year</h2><p class="d">28 June, Kunda and Prayagraj</p><p>From Mangarh Dham in her home town to a celebration in Prayagraj, the day belonged to one person only.</p></article>
+<div class="box"><h2>Public notice</h2><p><b>Wanted:</b> a lifetime of ordinary Mondays, sleepy conversations, silly laughter and long drives. Only one applicant will be considered: you.</p></div>
+<article><h2>One year, almost</h2><p>Sources confirm that he wants a lifetime more of them.</p></article>
+<section id="letter"><h2>A letter from the editor</h2>
+<p>Sometimes I wonder how beautifully mysterious this universe is. Out of billions of people, millions of places and countless possible paths, how did our paths cross? How did someone who was once a complete stranger become someone my heart feels so deeply connected to?</p>
+<p>There was a time when I didn’t even know you existed. I didn’t know that somewhere in this world there was a girl whose smile would become one of my favourite sights, whose voice would become my favourite sound, whose happiness would become so important to me, and whose presence would make even the most ordinary moments feel extraordinary.</p>
+<p>And then, one day, life introduced me to you.</p>
+<p>I wish you could see yourself through my eyes, just for a moment. You would understand how special you are to me. You would see that you’re not just a beautiful part of my life; you’ve become a part of the way I imagine my future. It’s not just your beauty that makes you special to me, it’s the little things that make you YOU. Your laughter, your innocence, your stubbornness, your dreams, your emotions, even those little things you probably don’t realise I notice.</p>
+<p>Sometimes I feel that I could spend hours telling you what you mean to me and still run out of words. Because how do you explain to someone that they have become your favourite thought in the middle of a busy day, the person you want to share every little achievement with, and the one whose happiness you genuinely wish to protect?</p>
+<p>I don’t want just the beautiful days with you. I want the ordinary Mondays, the sleepy conversations, the silly laughter, the long drives, the little celebrations, the difficult days and all those moments that might seem insignificant to the world but would mean everything to me because I’d be sharing them with you.</p>
+<p>And if there’s one thing I wish you never forget, it’s this:</p>
+<p>You are not just someone who came into my life. You are someone whose existence made my life feel a little more beautiful. I don’t just want you in my happiest memories; I want to make a lifetime of memories with you.</p>
+<p class="end">I love you, and I’m so grateful that, among all the people in this enormous universe, I got to find YOU. ❤️</p>
+</section>
+</main><script>
+const o=document.getElementById('o'),m=document.querySelector('main'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+m.style.animation='none';document.body.style.overflow='hidden';
+function done(){m.style.animation='';scrollTo(0,0);document.body.style.overflow='';o.style.opacity=0;o.style.pointerEvents='none';setTimeout(()=>o.remove(),1000)}
+o.addEventListener('click',()=>{if(still)return done();['a','b','c','d'].forEach((k,i)=>setTimeout(()=>o.classList.add(k),[0,600,1500,2800][i]));setTimeout(done,5200)},{once:true});
+</script></body></html>
